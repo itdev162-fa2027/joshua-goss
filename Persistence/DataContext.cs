@@ -8,6 +8,7 @@ public class DataContext : DbContext
     public string DbPath { get; }
 
     public DbSet<WeatherForecast> WeatherForecasts { get; set; }
+    public DbSet<Product> Products { get; set; }
 
     public DataContext()
     {
